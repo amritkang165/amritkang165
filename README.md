@@ -40,6 +40,10 @@ i like the parts that make software dependable: local data, clear failure messag
 
 [Browse merged contributions ↗](https://github.com/search?q=author%3Aamritkang165+is%3Apr+is%3Amerged&type=pullrequests)
 
+**Swift Collections · Contributor**
+
+[Merged contribution #888 ↗](https://github.com/apple/swift-collections/pull/888)
+
 **Neo.mjs · Contributor · 2 merged PRs**
 
 [![Neo.mjs Contributor @amritkang165](https://neomjs.com/badges/amritkang165-209233348/plate.svg)](https://neomjs.com/badges/amritkang165-209233348/)
