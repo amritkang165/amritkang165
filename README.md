@@ -38,25 +38,24 @@ i like the parts that make software dependable: local data, clear failure messag
 
 **fix the problem. test the edge cases. follow through on review.**
 
-**30 merged PRs · 27 in external repositories** · as of 17 November 2026.
 [Browse merged contributions ↗](https://github.com/search?q=author%3Aamritkang165+is%3Apr+is%3Amerged&type=pullrequests)
 
 **Neo.mjs · Contributor · 2 merged PRs**
 
 [![Neo.mjs Contributor @amritkang165](https://neomjs.com/badges/amritkang165-209233348/plate.svg)](https://neomjs.com/badges/amritkang165-209233348/)
 
-**Flisk · 10 merged PRs · highest completed issue: 5 kyu**
+**Flisk · Organization Member · Founding Contributor #6 · Green Belt**
 
-[![Flisk Founding Contributor #6 of 100 @amritkang165](https://img.shields.io/static/v1?label=%E2%9A%A1%20FOUNDING%20CONTRIBUTOR&message=%236%20of%20100%20%E2%80%A2%20%40amritkang165&color=06b6d4&labelColor=07080f&style=for-the-badge)](https://github.com/flisk-sh/flisk/discussions/3537#discussioncomment-19666840)
-[![Flisk Regular @amritkang165](https://img.shields.io/static/v1?label=FLISK%20REGULAR&message=5%2B%20merged%20PRs%20%E2%80%A2%20%40amritkang165&color=38bdf8&labelColor=07080f&style=for-the-badge)](https://github.com/flisk-sh/flisk/discussions/3537#discussioncomment-19666840)
+[![Flisk Founding Contributor #6 of 100 @amritkang165](https://img.shields.io/static/v1?label=%E2%9A%A1%20FOUNDING%20CONTRIBUTOR&message=%236%20of%20100%20%E2%80%A2%20%40amritkang165&color=06b6d4&labelColor=07080f&style=for-the-badge)](https://github.com/flisk-sh/flisk-cli/issues/60)
+[![Flisk Regular @amritkang165](https://img.shields.io/static/v1?label=FLISK%20REGULAR&message=5%2B%20merged%20PRs%20%E2%80%A2%20%40amritkang165&color=38bdf8&labelColor=07080f&style=for-the-badge)](https://github.com/flisk-sh/flisk-cli/issues/60)
 
-[![Flisk Green Belt, 6-5 kyu @amritkang165](https://img.shields.io/static/v1?label=FLISK%20GREEN%20BELT&message=6-5%20kyu%20%E2%80%A2%20%40amritkang165&color=22c55e&labelColor=07080f&style=for-the-badge)](https://github.com/flisk-sh/flisk/discussions/3537#discussioncomment-19666840)
-[![Flisk Hall of Fame, 10 merged PRs @amritkang165](https://img.shields.io/badge/FLISK%20HALL%20OF%20FAME-%40amritkang165%20%E2%80%A2%2010%20merged%20PRs-06b6d4?style=for-the-badge&labelColor=07080f)](https://github.com/flisk-sh/flisk/issues/1799)
+[![Flisk Green Belt, 6-5 kyu @amritkang165](https://img.shields.io/static/v1?label=FLISK%20GREEN%20BELT&message=6-5%20kyu%20%E2%80%A2%20%40amritkang165&color=22c55e&labelColor=07080f&style=for-the-badge)](https://github.com/flisk-sh/flisk-cli/issues/60)
 
 Selected merged contributions:
 
 | Project | Contribution | Merged PR |
 | :--- | :--- | :--- |
+| **Swift Collections** | Fixed incorrect indices when spanwise zip exits early, with regression tests. | [#888 ↗](https://github.com/apple/swift-collections/pull/888) |
 | **Neo.mjs** | Batched grid and table updates through the store, with table repaint handling, regression tests, and live-update checks. | [#21118 ↗](https://github.com/neomjs/neo/pull/21118) |
 | **Flisk** | Added `flisk stack --move` and `--remove`, with config validation, accurate JSON reports, and regression tests. | [#3828 ↗](https://github.com/flisk-sh/flisk/pull/3828) |
 | **PMD** | Deprecated the Java `AddEmptyString` rule without a replacement. | [#7311 ↗](https://github.com/pmd/pmd/pull/7311) |
