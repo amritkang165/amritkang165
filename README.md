@@ -21,23 +21,27 @@ i build native apps, backends, and developer tools.
 
 ## selected builds
 
-| build | what’s inside |
+| project | focus |
 | :--- | :--- |
-| [**Clippit** ↗](https://github.com/amritkang165/clippit) | Local clipboard history, snippets & on-device OCR.<br><sub>macOS · development preview · build from source</sub> |
-| [**MERAWARD** ↗](https://github.com/amritkang165/meraward) | Civic complaints → English/Hindi letters.<br><sub>team lead · frontend & ward data</sub> |
-| [**Placement Week Scheduler** ↗](https://github.com/amritkang165/placement-week-scheduler) | Interview scheduling that replans around delays.<br><sub>Python · OR-Tools</sub> |
-| [**Pocki** ↗](https://github.com/amritkang165/Pocki) | Payment screenshot → review → expense.<br><sub>iOS · Swift · offline-first</sub> |
-| [**ReGit** ↗](https://github.com/amritkang165/ReGit) | Versioned research, semantic diffs & collaboration.<br><sub>with Muneer Alam · workspace frontend</sub> |
+| [**Clippit** ↗](https://github.com/amritkang165/clippit) | `macOS` clipboard history |
+| [**MERAWARD** ↗](https://github.com/amritkang165/meraward) | `AWS` civic reporting |
+| [**Placement Scheduler** ↗](https://github.com/amritkang165/placement-week-scheduler) | `Python` interview replanning |
+| [**Pocki** ↗](https://github.com/amritkang165/Pocki) | `iOS` screenshot expenses |
+| [**ReGit** ↗](https://github.com/amritkang165/ReGit) | `React` research versioning |
 
 **side quests:** [iffy.ai](https://github.com/amritkang165/iffy-ai) · [exHacker](https://github.com/amritkang165/exHacker) · [TintAudit](https://github.com/amritkang165/TintAudit) · [Gotermi](https://github.com/amritkang165/Gotermi)
 
 ## open source
 
-- **Swift Collections** — zip edge cases. [#888 ↗](https://github.com/apple/swift-collections/pull/888)
-- **Neo.mjs** — batched updates & lifecycle cleanup. [#21118](https://github.com/neomjs/neo/pull/21118) · [#20723](https://github.com/neomjs/neo/pull/20723)
-- **Flisk** — org member · Green Belt · founding contributor **#6**. [selected work ↗](profile/BUILD_NOTES.md#current-public-contribution-highlights)
+| upstream | work |
+| :--- | :--- |
+| **Swift Collections** | [#888](https://github.com/apple/swift-collections/pull/888) |
+| **Neo.mjs** | [#21118](https://github.com/neomjs/neo/pull/21118) · [#20723](https://github.com/neomjs/neo/pull/20723) |
+| **Flisk** | [selected PRs ↗](profile/BUILD_NOTES.md#current-public-contribution-highlights) |
+| **PMD** | [#7311](https://github.com/pmd/pmd/pull/7311) |
+| **Wirelight** | [#34](https://github.com/boatngin/wirelight/pull/34) |
 
-<sub>also upstream: [PMD #7311](https://github.com/pmd/pmd/pull/7311) · [Wirelight #34](https://github.com/boatngin/wirelight/pull/34)</sub>
+<sub>Flisk · org member · Green Belt · founding contributor #6</sub>
 
 ## right now
 
