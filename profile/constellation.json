@@ -98,7 +98,9 @@
       "role": "MIT-licensed · development preview · build from source",
       "stack": "Swift / SwiftUI / Vision",
       "url": "https://github.com/amritkang165/clippit",
-      "alt": "Clippit: native macOS clipboard history with search, snippets, configurable shortcuts and on-device OCR. Clipboard data stays local. MIT-licensed development preview; build from source."
+      "alt": "Clippit: native macOS clipboard history with search, snippets, configurable shortcuts and on-device OCR. Clipboard data stays local. MIT-licensed development preview; build from source.",
+      "summary": "Local clipboard history, snippets & on-device OCR.",
+      "profile_note": "macOS · development preview · build from source"
     },
     {
       "id": "meraward",
@@ -112,7 +114,9 @@
       "role": "team lead · frontend & ward-data pipeline",
       "stack": "React / AWS Lambda / SQS / DynamoDB",
       "url": "https://github.com/amritkang165/meraward",
-      "alt": "MERAWARD: Delhi ward lookup and civic complaint demo. I led the three-person team and built the frontend and ward-data pipeline. React, Lambda, SQS and DynamoDB."
+      "alt": "MERAWARD: Delhi ward lookup and civic complaint demo. I led the three-person team and built the frontend and ward-data pipeline. React, Lambda, SQS and DynamoDB.",
+      "summary": "Civic complaints → English/Hindi letters.",
+      "profile_note": "team lead · frontend & ward data"
     },
     {
       "id": "scheduler",
@@ -126,7 +130,9 @@
       "role": "800 students · 35 companies · generated dataset",
       "stack": "Python / OR-Tools / FastAPI / React",
       "url": "https://github.com/amritkang165/placement-week-scheduler",
-      "alt": "Placement Week Scheduler: a CP-SAT interview scheduler and disruption-aware replanner tested on a generated dataset of 800 students and 35 companies. Python, OR-Tools, FastAPI and React."
+      "alt": "Placement Week Scheduler: a CP-SAT interview scheduler and disruption-aware replanner tested on a generated dataset of 800 students and 35 companies. Python, OR-Tools, FastAPI and React.",
+      "summary": "Interview scheduling that replans around delays.",
+      "profile_note": "Python · OR-Tools"
     },
     {
       "id": "pocki",
@@ -140,7 +146,9 @@
       "role": "offline-first · MIT-licensed",
       "stack": "Swift 6 / SwiftUI / SwiftData / Vision",
       "url": "https://github.com/amritkang165/Pocki",
-      "alt": "Pocki: native iOS expense tracking with on-device OCR to prefill UPI screenshots. Review and correct details before saving. Parsing and storage stay on the phone. MIT-licensed."
+      "alt": "Pocki: native iOS expense tracking with on-device OCR to prefill UPI screenshots. Review and correct details before saving. Parsing and storage stay on the phone. MIT-licensed.",
+      "summary": "Payment screenshot → review → expense.",
+      "profile_note": "iOS · Swift · offline-first"
     },
     {
       "id": "regit",
@@ -154,7 +162,9 @@
       "role": "co-built with Muneer Alam · workspace frontend",
       "stack": "React / TypeScript / FastAPI / Yjs",
       "url": "https://github.com/amritkang165/ReGit",
-      "alt": "ReGit: version control for research with semantic diffs and prose merges. Co-built with Muneer Alam; I built the research workspace frontend. Top 6 at Gradient Rush."
+      "alt": "ReGit: version control for research with semantic diffs and prose merges. Co-built with Muneer Alam; I built the research workspace frontend. Top 6 at Gradient Rush.",
+      "summary": "Versioned research, semantic diffs & collaboration.",
+      "profile_note": "with Muneer Alam · workspace frontend"
     }
   ],
   "current_contributions": [

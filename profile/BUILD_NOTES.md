@@ -68,7 +68,7 @@ Carried forward from the [published profile record](https://github.com/amritkang
 
 ## how this sky is made
 
-Python draws the stars, connections, and project cards as self-contained SVGs. a light enters from the left, visits each constellation star, and reveals the labels once. after the reveal, the completed constellation gently twinkles. reduced motion shows the finished sky immediately. the banner, cards, and section markers share the same silver-blue palette, with separate phone layouts and support for light and dark GitHub themes.
+Python generates the constellation banner as a self-contained SVG. A light enters from the left and visits each main star once; the completed sky then gently twinkles. Reduced motion shows the finished sky immediately. The rest of the profile uses native Markdown: text, tables, links and a code block. No image cards or repeated backgrounds.
 
 edit [`profile/constellation.json`](constellation.json), then run:
 
