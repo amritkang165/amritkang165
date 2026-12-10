@@ -1,0 +1,32 @@
+name: Check constellation profile
+
+on:
+  push:
+    paths:
+      - "profile/constellation.json"
+      - ".github/scripts/constellation*.py"
+      - ".github/workflows/constellation.yml"
+      - "assets/constellation/**"
+      - "README.md"
+  pull_request:
+    paths:
+      - "profile/constellation.json"
+      - ".github/scripts/constellation*.py"
+      - ".github/workflows/constellation.yml"
+      - "assets/constellation/**"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify generated assets
+        run: python .github/scripts/constellation.py --check

@@ -1,0 +1,219 @@
+{
+  "name": "Amrit Kang",
+  "handle": "amritkang165",
+  "location": "Bengaluru",
+  "education": "BITS Pilani · B.Sc. Computer Science · 2025–2029",
+  "intro": "i build native apps, backends, and developer tools.",
+  "tagline": "the idea usually arrives at 2am. the commit history can explain the rest.",
+  "links": {
+    "portfolio": "https://amritkang.vercel.app",
+    "linkedin": "https://www.linkedin.com/in/amritkang28/",
+    "email": "mailto:amritkang2805@icloud.com",
+    "posts": "https://dev.to/amritkang165",
+    "aws": "https://builder.aws.com/profile/jattkang"
+  },
+  "clusters": [
+    {
+      "id": "systems",
+      "name": "systems",
+      "lines": [
+        "Python / Go / FastAPI",
+        "AWS / Docker / deployment"
+      ],
+      "detail": "MERAWARD · Placement Scheduler"
+    },
+    {
+      "id": "native",
+      "name": "native apps",
+      "lines": [
+        "Swift / SwiftUI / SwiftData",
+        "macOS / iOS / on-device OCR"
+      ],
+      "detail": "Clippit · Pocki · JattChat"
+    },
+    {
+      "id": "research",
+      "name": "AI & research",
+      "lines": [
+        "agents / retrieval / LLM APIs",
+        "ReGit / exHacker / iffy.ai"
+      ],
+      "detail": "ReGit · exHacker · iffy.ai"
+    },
+    {
+      "id": "open-source",
+      "name": "open source",
+      "lines": [
+        "Swift Collections / Neo.mjs",
+        "Flisk member / Green Belt"
+      ],
+      "detail": "Swift Collections · Neo.mjs"
+    },
+    {
+      "id": "community",
+      "name": "people & ideas",
+      "lines": [
+        "Hack Club / Ignite Room",
+        "bring builders into the same room"
+      ],
+      "detail": "bringing builders together"
+    }
+  ],
+  "contributions": [
+    {
+      "id": "flisk-schema",
+      "title": "service manifest schema",
+      "number": 416,
+      "lines": [
+        "editor guidance and validation for service.json.",
+        "legacy fields, generated manifests, and contract tests."
+      ],
+      "stack": "JSON Schema · service configuration · contract testing",
+      "url": "https://github.com/flisk-sh/flisk/pull/416",
+      "alt": "Flisk merged PR #416: JSON Schema for service.json, including legacy fields, resource types, generated manifests and contract tests."
+    },
+    {
+      "id": "flisk-docs",
+      "title": "the details in the docs",
+      "number": 3535,
+      "lines": [
+        "unit tests for the docs tooling’s text calculations.",
+        "Unicode, monospace character advance, and pixel rounding."
+      ],
+      "stack": "unit testing · developer experience · docs tooling",
+      "url": "https://github.com/flisk-sh/flisk/pull/3535",
+      "alt": "Flisk merged PR #3535: unit tests for Unicode, printable ASCII boundaries, monospace character advance, text width and pixel rounding."
+    }
+  ],
+  "projects": [
+    {
+      "id": "clippit",
+      "name": "Clippit",
+      "category": "NATIVE macOS / DEVELOPMENT PREVIEW",
+      "headline": "clipboard history that stays on your Mac.",
+      "lines": [
+        "searchable clipboard history, snippets, and shortcuts.",
+        "local storage and on-device OCR."
+      ],
+      "role": "MIT-licensed · development preview · build from source",
+      "stack": "Swift / SwiftUI / Vision",
+      "url": "https://github.com/amritkang165/clippit",
+      "alt": "Clippit: native macOS clipboard history with search, snippets, configurable shortcuts and on-device OCR. Clipboard data stays local. MIT-licensed development preview; build from source."
+    },
+    {
+      "id": "meraward",
+      "name": "MERAWARD",
+      "category": "CIVIC TECH / TEAM BUILD",
+      "headline": "a complaint with somewhere to go.",
+      "lines": [
+        "find a Delhi ward. prepare a civic complaint.",
+        "voice, photo, or text → English & Hindi letters."
+      ],
+      "role": "team lead · frontend & ward-data pipeline",
+      "stack": "React / AWS Lambda / SQS / DynamoDB",
+      "url": "https://github.com/amritkang165/meraward",
+      "alt": "MERAWARD: Delhi ward lookup and civic complaint demo. I led the three-person team and built the frontend and ward-data pipeline. React, Lambda, SQS and DynamoDB."
+    },
+    {
+      "id": "scheduler",
+      "name": "Placement Week Scheduler",
+      "category": "OPTIMIZATION / SYSTEMS",
+      "headline": "when one late interview breaks the plan.",
+      "lines": [
+        "constraint-based interview scheduling.",
+        "replan after delays with fewer moved bookings."
+      ],
+      "role": "800 students · 35 companies · generated dataset",
+      "stack": "Python / OR-Tools / FastAPI / React",
+      "url": "https://github.com/amritkang165/placement-week-scheduler",
+      "alt": "Placement Week Scheduler: a CP-SAT interview scheduler and disruption-aware replanner tested on a generated dataset of 800 students and 35 companies. Python, OR-Tools, FastAPI and React."
+    },
+    {
+      "id": "pocki",
+      "name": "Pocki",
+      "category": "NATIVE iOS / OPEN SOURCE",
+      "headline": "a screenshot becomes an expense.",
+      "lines": [
+        "on-device OCR prefills UPI payment details.",
+        "review amount, merchant, and date before saving."
+      ],
+      "role": "offline-first · MIT-licensed",
+      "stack": "Swift 6 / SwiftUI / SwiftData / Vision",
+      "url": "https://github.com/amritkang165/Pocki",
+      "alt": "Pocki: native iOS expense tracking with on-device OCR to prefill UPI screenshots. Review and correct details before saving. Parsing and storage stay on the phone. MIT-licensed."
+    },
+    {
+      "id": "regit",
+      "name": "ReGit",
+      "category": "RESEARCH TOOLS / TEAM BUILD",
+      "headline": "research deserves a better history.",
+      "lines": [
+        "version PDFs, documents, LLM chats, and code.",
+        "semantic diffs, prose merges, shared workspaces."
+      ],
+      "role": "co-built with Muneer Alam · workspace frontend",
+      "stack": "React / TypeScript / FastAPI / Yjs",
+      "url": "https://github.com/amritkang165/ReGit",
+      "alt": "ReGit: version control for research with semantic diffs and prose merges. Co-built with Muneer Alam; I built the research workspace frontend. Top 6 at Gradient Rush."
+    }
+  ],
+  "current_contributions": [
+    {
+      "project": "Swift Collections",
+      "contribution": "Fixed incorrect indices when spanwise zip exits early, with regression tests.",
+      "url": "https://github.com/apple/swift-collections/pull/888"
+    },
+    {
+      "project": "Neo.mjs",
+      "contribution": "Batched grid and table updates through the store, with table repaint handling, regression tests, and live-update checks.",
+      "url": "https://github.com/neomjs/neo/pull/21118"
+    },
+    {
+      "project": "Flisk",
+      "contribution": "Added `flisk stack --move` and `--remove`, with config validation, accurate JSON reports, and regression tests.",
+      "url": "https://github.com/flisk-sh/flisk/pull/3828"
+    },
+    {
+      "project": "PMD",
+      "contribution": "Deprecated the Java `AddEmptyString` rule without a replacement.",
+      "url": "https://github.com/pmd/pmd/pull/7311"
+    },
+    {
+      "project": "Flisk",
+      "contribution": "Added a JSON Schema for `service.json`, with editor guidance, validation, and contract tests for generated manifests.",
+      "url": "https://github.com/flisk-sh/flisk/pull/416"
+    },
+    {
+      "project": "Flisk",
+      "contribution": "Added `flisk open --print` for scripts and SSH sessions, with regression coverage for URL selection and failure cases.",
+      "url": "https://github.com/flisk-sh/flisk/pull/3623"
+    },
+    {
+      "project": "Neo.mjs",
+      "contribution": "Cancelled pending buffer, debounce, and throttle calls when an instance is destroyed; covered cleanup and wrapper reuse with regression tests.",
+      "url": "https://github.com/neomjs/neo/pull/20723"
+    },
+    {
+      "project": "Wirelight",
+      "contribution": "Documented UI demo mode so contributors can explore the app without starting a real VPN tunnel.",
+      "url": "https://github.com/boatngin/wirelight/pull/34"
+    }
+  ],
+  "upstream_profiles": [
+    {
+      "name": "Swift Collections",
+      "detail": "contributor / merged #888",
+      "url": "https://github.com/apple/swift-collections/pull/888"
+    },
+    {
+      "name": "Neo.mjs",
+      "detail": "contributor / 2 merged PRs",
+      "url": "https://github.com/neomjs/neo/pull/21118"
+    },
+    {
+      "name": "Flisk",
+      "detail": "member · Green Belt · founder #6",
+      "url": "https://github.com/flisk-sh/flisk/pull/3828"
+    }
+  ]
+}
