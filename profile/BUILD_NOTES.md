@@ -41,6 +41,19 @@ the [original submission](https://github.com/amritkang165/meraward/blob/HEAD/doc
 
 - **[LaunderLens](https://github.com/amritkang165/Launder-Lens)** — an experiment in graph-based transaction analysis. `Node.js`
 
+## Flisk badges and merged PR counts
+
+Checked **11 Dec 2026**. The [official Flisk founding-contributor record](https://github.com/flisk-sh/flisk-cli/issues/60) lists **Founding Contributor #6 of 100**, **Flisk Regular (5+ merged PRs)** and **Green Belt (6–5 kyu)** for `amritkang165`. The README embeds those issued badge URLs unchanged.
+
+| Scope | Public authored merged PRs | Source |
+| :--- | ---: | :--- |
+| Current `flisk-sh/flisk-cli` repository | 8 | [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aamritkang165+repo%3Aflisk-sh%2Fflisk-cli&type=pullrequests) |
+| All currently public repositories | 42 | [GitHub search](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aamritkang165&type=pullrequests) |
+
+Both GitHub search responses reported complete results. The overall count includes self-owned and team repositories; it is not a count of independent upstream contributions. Private, deleted or unavailable repositories are excluded. In particular, older PRs from the unavailable `flisk-sh/flisk` repository are not included, so **8 is the current Flisk CLI count, not a lifetime Flisk total**. Badge tiers are thresholds, not exact lifetime counts.
+
+The [count snapshot](flisk-pr-snapshot.json) retains the queries, public PR URLs and merge timestamps used for these totals. Earlier contribution highlights below remain as historical context.
+
 ## Current public contribution highlights
 
 Carried forward from the [published profile record](https://github.com/amritkang165/amritkang165/blob/d89b9ad/README.md). Swift Collections, Neo.mjs, PMD and Wirelight merge states were checked against GitHub when this profile was published. Flisk entries retain the profile’s existing public record.
@@ -68,7 +81,7 @@ Carried forward from the [published profile record](https://github.com/amritkang
 
 ## how this sky is made
 
-Python generates the constellation banner as a self-contained SVG. A light enters from the left and visits each main star once; the completed sky then gently twinkles. Reduced motion shows the finished sky immediately. The rest of the profile uses native Markdown: text, tables, links and a code block. No image cards or repeated backgrounds.
+Python generates the constellation banner as a self-contained SVG. A light enters from the left and visits each main star once; the completed sky then gently twinkles. Reduced motion shows the finished sky immediately. The rest of the profile uses native Markdown: text, tables, links and a code block. The only additional images are the official Flisk contributor badges, linked to their issuer record.
 
 edit [`profile/constellation.json`](constellation.json), then run:
 

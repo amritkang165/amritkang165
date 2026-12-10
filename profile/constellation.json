@@ -44,10 +44,10 @@
       "id": "open-source",
       "name": "open source",
       "lines": [
-        "Swift Collections / Neo.mjs",
-        "Flisk member / Green Belt"
+        "Flisk / organization member",
+        "Founding contributor #6 / Green Belt"
       ],
-      "detail": "Swift Collections · Neo.mjs"
+      "detail": "founding contributor #6 of 100"
     },
     {
       "id": "community",
@@ -268,5 +268,32 @@
     "Flisk": "CLI commands · manifest schema",
     "PMD": "Java rule cleanup",
     "Wirelight": "Contributor demo docs"
+  },
+  "flisk": {
+    "name": "Flisk",
+    "url": "https://github.com/flisk-sh/flisk-cli",
+    "badge_record": "https://github.com/flisk-sh/flisk-cli/issues/60",
+    "badges": [
+      {
+        "label": "Flisk Founding Contributor #6 of 100",
+        "image": "https://img.shields.io/static/v1?label=%E2%9A%A1%20FOUNDING%20CONTRIBUTOR&message=%236%20of%20100%20%E2%80%A2%20%40amritkang165&color=06b6d4&labelColor=07080f&style=for-the-badge",
+        "source": "https://github.com/flisk-sh/flisk-cli/issues/60"
+      },
+      {
+        "label": "Flisk Regular — 5+ merged PRs",
+        "image": "https://img.shields.io/static/v1?label=FLISK%20REGULAR&message=5%2B%20merged%20PRs%20%E2%80%A2%20%40amritkang165&color=38bdf8&labelColor=07080f&style=for-the-badge",
+        "source": "https://github.com/flisk-sh/flisk-cli/issues/60"
+      },
+      {
+        "label": "Flisk Green Belt — 6–5 kyu",
+        "image": "https://img.shields.io/static/v1?label=FLISK%20GREEN%20BELT&message=6-5%20kyu%20%E2%80%A2%20%40amritkang165&color=22c55e&labelColor=07080f&style=for-the-badge",
+        "source": "https://github.com/flisk-sh/flisk-cli/issues/60"
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "public_merged_prs": 42,
+    "public_search_url": "https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aamritkang165&type=pullrequests",
+    "cli_merged_prs": 8,
+    "cli_search_url": "https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aamritkang165+repo%3Aflisk-sh%2Fflisk-cli&type=pullrequests"
   }
 }

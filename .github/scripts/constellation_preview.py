@@ -1,7 +1,8 @@
-"""Offline preview for the small Markdown subset used by the profile.
+"""Standalone preview for the small Markdown subset used by the profile.
 
 GitHub remains the reference renderer; this preview supports native headings,
 links, tables, lists, code blocks and the single banner's picture element.
+The official Flisk badges load from their original Shields.io URLs.
 """
 
 import base64
@@ -32,11 +33,12 @@ def markdown(value):
             rendered.append('<pre><code>'+html.escape("\n".join(block.splitlines()[1:-1]))+'</code></pre>')
         elif block.startswith("|"):
             rows=[line.strip().strip("|").split("|") for line in block.splitlines()]
+            align=['right' if cell.strip().endswith(':') else 'left' for cell in rows[1]]
             parts=['<div class="table-wrap"><table><thead><tr>']
-            parts.extend('<th>'+inline(cell.strip())+'</th>' for cell in rows[0])
+            parts.extend(f'<th align="{align[i]}">'+inline(cell.strip())+'</th>' for i,cell in enumerate(rows[0]))
             parts.append('</tr></thead><tbody>')
             for row in rows[2:]:
-                parts.append('<tr>'+''.join('<td>'+inline(cell.strip())+'</td>' for cell in row)+'</tr>')
+                parts.append('<tr>'+''.join(f'<td align="{align[i]}">'+inline(cell.strip())+'</td>' for i,cell in enumerate(row))+'</tr>')
             parts.append('</tbody></table></div>')
             rendered.append(''.join(parts))
         elif block.startswith("- "):
@@ -52,6 +54,7 @@ CSS="""
 *{box-sizing:border-box}body{margin:0;padding:32px;background:#0d1117;color:#e6edf3;
 font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 article{max-width:920px;margin:auto}img{display:block;max-width:100%;height:auto}
+img[alt^="Flisk"]{display:inline-block;vertical-align:middle;margin:3px 2px 3px 0}
 a{color:#79b8ff;text-decoration:none}a:hover{text-decoration:underline}
 p{margin:18px 0}h2{font-size:23px;line-height:1.4;font-weight:600;margin:34px 0 16px;
 padding-bottom:8px;border-bottom:1px solid #30363d}sub{font-size:12px;vertical-align:baseline;color:#9da7b3}
@@ -61,6 +64,7 @@ font-size:.9em;padding:.15em .35em;background:#6e768133;border-radius:4px}pre co
 li{margin:9px 0}ul{padding-left:24px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;
 width:100%;font-size:15px}th,td{padding:11px 14px;border:1px solid #30363d;text-align:left}
 th{font-weight:600}td:first-child{width:29%;min-width:124px}tbody tr:nth-child(even){background:#161b2233}
+th[align="right"],td[align="right"]{text-align:right}
 hr{height:1px;border:0;background:#30363d;margin:30px 0}
 @media(max-width:600px){body{padding:16px}th,td{padding:9px 10px}table{font-size:14px}
 td:first-child{min-width:103px;width:32%}h2{font-size:21px}pre{font-size:12px}}

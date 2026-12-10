@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "profile/constellation.json"
+      - "profile/flisk-pr-snapshot.json"
       - ".github/scripts/constellation*.py"
       - ".github/workflows/constellation.yml"
       - "assets/constellation/**"
@@ -11,6 +12,7 @@ on:
   pull_request:
     paths:
       - "profile/constellation.json"
+      - "profile/flisk-pr-snapshot.json"
       - ".github/scripts/constellation*.py"
       - ".github/workflows/constellation.yml"
       - "assets/constellation/**"

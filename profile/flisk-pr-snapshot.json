@@ -1,0 +1,271 @@
+{
+  "checked_on": "2026-12-11",
+  "badge_record": "https://github.com/flisk-sh/flisk-cli/issues/60",
+  "scopes": {
+    "flisk": {
+      "count": 8,
+      "query": "is:pr is:merged is:public author:amritkang165 repo:flisk-sh/flisk-cli",
+      "url": "https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aamritkang165+repo%3Aflisk-sh%2Fflisk-cli&type=pullrequests",
+      "prs": [
+        {
+          "number": 454,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/454",
+          "merged_at": "2026-12-06T18:32:41Z"
+        },
+        {
+          "number": 446,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/446",
+          "merged_at": "2026-12-06T16:35:52Z"
+        },
+        {
+          "number": 403,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/403",
+          "merged_at": "2026-12-06T16:46:34Z"
+        },
+        {
+          "number": 402,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/402",
+          "merged_at": "2026-12-06T16:47:36Z"
+        },
+        {
+          "number": 401,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/401",
+          "merged_at": "2026-12-06T18:32:12Z"
+        },
+        {
+          "number": 400,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/400",
+          "merged_at": "2026-12-06T18:15:23Z"
+        },
+        {
+          "number": 398,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/398",
+          "merged_at": "2026-12-06T17:00:12Z"
+        },
+        {
+          "number": 384,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/384",
+          "merged_at": "2026-12-05T20:22:07Z"
+        }
+      ]
+    },
+    "total": {
+      "count": 42,
+      "query": "is:pr is:merged is:public author:amritkang165",
+      "url": "https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aamritkang165&type=pullrequests",
+      "prs": [
+        {
+          "number": 7452,
+          "url": "https://github.com/pmd/pmd/pull/7452",
+          "merged_at": "2026-12-09T17:14:08Z"
+        },
+        {
+          "number": 7451,
+          "url": "https://github.com/pmd/pmd/pull/7451",
+          "merged_at": "2026-12-09T17:54:08Z"
+        },
+        {
+          "number": 454,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/454",
+          "merged_at": "2026-12-06T18:32:41Z"
+        },
+        {
+          "number": 446,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/446",
+          "merged_at": "2026-12-06T16:35:52Z"
+        },
+        {
+          "number": 403,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/403",
+          "merged_at": "2026-12-06T16:46:34Z"
+        },
+        {
+          "number": 402,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/402",
+          "merged_at": "2026-12-06T16:47:36Z"
+        },
+        {
+          "number": 401,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/401",
+          "merged_at": "2026-12-06T18:32:12Z"
+        },
+        {
+          "number": 400,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/400",
+          "merged_at": "2026-12-06T18:15:23Z"
+        },
+        {
+          "number": 398,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/398",
+          "merged_at": "2026-12-06T17:00:12Z"
+        },
+        {
+          "number": 384,
+          "url": "https://github.com/flisk-sh/flisk-cli/pull/384",
+          "merged_at": "2026-12-05T20:22:07Z"
+        },
+        {
+          "number": 1010,
+          "url": "https://github.com/jenkinsci/plugin-installation-manager-tool/pull/1010",
+          "merged_at": "2026-12-05T12:39:06Z"
+        },
+        {
+          "number": 4600,
+          "url": "https://github.com/highlightjs/highlight.js/pull/4600",
+          "merged_at": "2026-12-06T20:10:58Z"
+        },
+        {
+          "number": 888,
+          "url": "https://github.com/apple/swift-collections/pull/888",
+          "merged_at": "2026-11-30T20:26:22Z"
+        },
+        {
+          "number": 1859,
+          "url": "https://github.com/OneBusAway/onebusaway-ios/pull/1859",
+          "merged_at": "2026-11-21T02:59:50Z"
+        },
+        {
+          "number": 1858,
+          "url": "https://github.com/OneBusAway/onebusaway-ios/pull/1858",
+          "merged_at": "2026-11-21T03:13:15Z"
+        },
+        {
+          "number": 1840,
+          "url": "https://github.com/OneBusAway/onebusaway-ios/pull/1840",
+          "merged_at": "2026-11-20T17:51:55Z"
+        },
+        {
+          "number": 19,
+          "url": "https://github.com/CeyNova-Labs/ceynox-watch/pull/19",
+          "merged_at": "2026-11-20T11:11:58Z"
+        },
+        {
+          "number": 35,
+          "url": "https://github.com/ddingddong9/gitmorning/pull/35",
+          "merged_at": "2026-12-02T04:52:23Z"
+        },
+        {
+          "number": 166,
+          "url": "https://github.com/mauwii/pokerchipcase/pull/166",
+          "merged_at": "2026-11-19T00:50:45Z"
+        },
+        {
+          "number": 6,
+          "url": "https://github.com/ramos1053/MPP-Viewer-Mac/pull/6",
+          "merged_at": "2026-11-18T13:58:57Z"
+        },
+        {
+          "number": 34,
+          "url": "https://github.com/ddingddong9/gitmorning/pull/34",
+          "merged_at": "2026-11-19T04:39:41Z"
+        },
+        {
+          "number": 35,
+          "url": "https://github.com/boatngin/wirelight/pull/35",
+          "merged_at": "2026-11-17T13:21:25Z"
+        },
+        {
+          "number": 34,
+          "url": "https://github.com/boatngin/wirelight/pull/34",
+          "merged_at": "2026-11-16T13:13:04Z"
+        },
+        {
+          "number": 21118,
+          "url": "https://github.com/neomjs/neo/pull/21118",
+          "merged_at": "2026-11-17T10:20:53Z"
+        },
+        {
+          "number": 397,
+          "url": "https://github.com/mysticcoders/volant/pull/397",
+          "merged_at": "2026-11-13T19:18:32Z"
+        },
+        {
+          "number": 14,
+          "url": "https://github.com/boatngin/wirelight/pull/14",
+          "merged_at": "2026-11-12T00:09:17Z"
+        },
+        {
+          "number": 22680,
+          "url": "https://github.com/checkstyle/checkstyle/pull/22680",
+          "merged_at": "2026-11-12T16:54:17Z"
+        },
+        {
+          "number": 133,
+          "url": "https://github.com/Muneer320/klicky/pull/133",
+          "merged_at": "2026-11-12T14:58:37Z"
+        },
+        {
+          "number": 144,
+          "url": "https://github.com/laaielichter/Gulliver/pull/144",
+          "merged_at": "2026-11-16T05:40:43Z"
+        },
+        {
+          "number": 139,
+          "url": "https://github.com/laaielichter/Gulliver/pull/139",
+          "merged_at": "2026-11-16T05:40:39Z"
+        },
+        {
+          "number": 13,
+          "url": "https://github.com/amritkang165/clippit/pull/13",
+          "merged_at": "2026-11-10T15:33:42Z"
+        },
+        {
+          "number": 137,
+          "url": "https://github.com/laaielichter/Gulliver/pull/137",
+          "merged_at": "2026-11-15T08:01:17Z"
+        },
+        {
+          "number": 11,
+          "url": "https://github.com/srebughini/ASALIPY/pull/11",
+          "merged_at": "2026-11-11T08:39:35Z"
+        },
+        {
+          "number": 50,
+          "url": "https://github.com/thecharydev/catnotch/pull/50",
+          "merged_at": "2026-11-11T06:00:36Z"
+        },
+        {
+          "number": 20723,
+          "url": "https://github.com/neomjs/neo/pull/20723",
+          "merged_at": "2026-11-10T15:20:46Z"
+        },
+        {
+          "number": 7311,
+          "url": "https://github.com/pmd/pmd/pull/7311",
+          "merged_at": "2026-11-11T10:06:39Z"
+        },
+        {
+          "number": 2898,
+          "url": "https://github.com/nicklockwood/SwiftFormat/pull/2898",
+          "merged_at": "2026-11-14T11:06:32Z"
+        },
+        {
+          "number": 472,
+          "url": "https://github.com/NovaCode37/Prism-platform/pull/472",
+          "merged_at": "2026-12-05T07:38:19Z"
+        },
+        {
+          "number": 4,
+          "url": "https://github.com/muneer406/Sudoku-Solver-Python/pull/4",
+          "merged_at": "2026-09-16T12:28:39Z"
+        },
+        {
+          "number": 1,
+          "url": "https://github.com/amritkang165/ReGit/pull/1",
+          "merged_at": "2026-09-16T06:40:00Z"
+        },
+        {
+          "number": 16,
+          "url": "https://github.com/Muneer320/ReGit/pull/16",
+          "merged_at": "2026-09-16T06:10:14Z"
+        },
+        {
+          "number": 15,
+          "url": "https://github.com/Muneer320/ReGit/pull/15",
+          "merged_at": "2026-08-22T23:20:55Z"
+        }
+      ]
+    }
+  },
+  "note": "Counts cover authored PRs in currently public, searchable repositories. Private or unavailable repositories, including the previous flisk-sh/flisk repository, are excluded. The CLI count is not a lifetime Flisk total."
+}
