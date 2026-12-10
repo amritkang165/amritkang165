@@ -21,27 +21,27 @@ i build native apps, backends, and developer tools.
 
 ## selected builds
 
-| project | focus |
+| project | the idea |
 | :--- | :--- |
-| [**Clippit** ↗](https://github.com/amritkang165/clippit) | `macOS` clipboard history |
-| [**MERAWARD** ↗](https://github.com/amritkang165/meraward) | `AWS` civic reporting |
-| [**Placement Scheduler** ↗](https://github.com/amritkang165/placement-week-scheduler) | `Python` interview replanning |
-| [**Pocki** ↗](https://github.com/amritkang165/Pocki) | `iOS` screenshot expenses |
-| [**ReGit** ↗](https://github.com/amritkang165/ReGit) | `React` research versioning |
+| [**Clippit**](https://github.com/amritkang165/clippit)<br><sub>🔵 macOS · preview</sub> | Clipboard history that stays on your Mac.<br><sub>`SwiftUI` · `Vision`</sub> |
+| [**MERAWARD**](https://github.com/amritkang165/meraward)<br><sub>🟢 civic tech</sub> | Voice, photos & text → bilingual complaint letters.<br><sub>`React` · `AWS` · team lead</sub> |
+| [**Placement Scheduler**](https://github.com/amritkang165/placement-week-scheduler)<br><sub>🟢 systems</sub> | Interview plans that adapt to delays.<br><sub>`Python` · `OR-Tools`</sub> |
+| [**Pocki**](https://github.com/amritkang165/Pocki)<br><sub>🔵 iOS</sub> | UPI screenshot → review → expense.<br><sub>`SwiftUI` · `Vision`</sub> |
+| [**ReGit**](https://github.com/amritkang165/ReGit)<br><sub>🟣 research</sub> | Versioned research, semantic diffs & collaboration.<br><sub>`React` · `Yjs` · workspace frontend</sub> |
 
 **side quests:** [iffy.ai](https://github.com/amritkang165/iffy-ai) · [exHacker](https://github.com/amritkang165/exHacker) · [TintAudit](https://github.com/amritkang165/TintAudit) · [Gotermi](https://github.com/amritkang165/Gotermi)
 
 ## open source
 
-| upstream | work |
+| upstream | merged work |
 | :--- | :--- |
-| **Swift Collections** | [#888](https://github.com/apple/swift-collections/pull/888) |
-| **Neo.mjs** | [#21118](https://github.com/neomjs/neo/pull/21118) · [#20723](https://github.com/neomjs/neo/pull/20723) |
-| **Flisk** | [selected PRs ↗](profile/BUILD_NOTES.md#current-public-contribution-highlights) |
-| **PMD** | [#7311](https://github.com/pmd/pmd/pull/7311) |
-| **Wirelight** | [#34](https://github.com/boatngin/wirelight/pull/34) |
+| [**Swift Collections**](https://github.com/apple/swift-collections) | Spanwise zip indices<br><sub>[#888](https://github.com/apple/swift-collections/pull/888)</sub> |
+| [**Neo.mjs**](https://github.com/neomjs/neo) | Store batches · lifecycle cleanup<br><sub>[#21118](https://github.com/neomjs/neo/pull/21118) · [#20723](https://github.com/neomjs/neo/pull/20723)</sub> |
+| [**Flisk**](profile/BUILD_NOTES.md#current-public-contribution-highlights) | CLI commands · manifest schema<br><sub>[selected PRs ↗](profile/BUILD_NOTES.md#current-public-contribution-highlights)</sub> |
+| [**PMD**](https://github.com/pmd/pmd) | Java rule cleanup<br><sub>[#7311](https://github.com/pmd/pmd/pull/7311)</sub> |
+| [**Wirelight**](https://github.com/boatngin/wirelight) | Contributor demo docs<br><sub>[#34](https://github.com/boatngin/wirelight/pull/34)</sub> |
 
-<sub>Flisk · org member · Green Belt · founding contributor #6</sub>
+<sub>Flisk org member · 🟢 Green Belt · founding contributor #6</sub>
 
 ## right now
 

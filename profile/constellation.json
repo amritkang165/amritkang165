@@ -101,7 +101,13 @@
       "alt": "Clippit: native macOS clipboard history with search, snippets, configurable shortcuts and on-device OCR. Clipboard data stays local. MIT-licensed development preview; build from source.",
       "summary": "Local clipboard history, snippets & on-device OCR.",
       "profile_note": "macOS · development preview · build from source",
-      "focus": "`macOS` clipboard history"
+      "focus": "Clipboard history that stays on your Mac.",
+      "profile_category": "🔵 macOS · preview",
+      "profile_stack": [
+        "SwiftUI",
+        "Vision"
+      ],
+      "profile_role": ""
     },
     {
       "id": "meraward",
@@ -118,7 +124,13 @@
       "alt": "MERAWARD: Delhi ward lookup and civic complaint demo. I led the three-person team and built the frontend and ward-data pipeline. React, Lambda, SQS and DynamoDB.",
       "summary": "Civic complaints → English/Hindi letters.",
       "profile_note": "team lead · frontend & ward data",
-      "focus": "`AWS` civic reporting"
+      "focus": "Voice, photos & text → bilingual complaint letters.",
+      "profile_category": "🟢 civic tech",
+      "profile_stack": [
+        "React",
+        "AWS"
+      ],
+      "profile_role": "team lead"
     },
     {
       "id": "scheduler",
@@ -135,8 +147,14 @@
       "alt": "Placement Week Scheduler: a CP-SAT interview scheduler and disruption-aware replanner tested on a generated dataset of 800 students and 35 companies. Python, OR-Tools, FastAPI and React.",
       "summary": "Interview scheduling that replans around delays.",
       "profile_note": "Python · OR-Tools",
-      "focus": "`Python` interview replanning",
-      "display_name": "Placement Scheduler"
+      "focus": "Interview plans that adapt to delays.",
+      "display_name": "Placement Scheduler",
+      "profile_category": "🟢 systems",
+      "profile_stack": [
+        "Python",
+        "OR-Tools"
+      ],
+      "profile_role": ""
     },
     {
       "id": "pocki",
@@ -153,7 +171,13 @@
       "alt": "Pocki: native iOS expense tracking with on-device OCR to prefill UPI screenshots. Review and correct details before saving. Parsing and storage stay on the phone. MIT-licensed.",
       "summary": "Payment screenshot → review → expense.",
       "profile_note": "iOS · Swift · offline-first",
-      "focus": "`iOS` screenshot expenses"
+      "focus": "UPI screenshot → review → expense.",
+      "profile_category": "🔵 iOS",
+      "profile_stack": [
+        "SwiftUI",
+        "Vision"
+      ],
+      "profile_role": ""
     },
     {
       "id": "regit",
@@ -170,7 +194,13 @@
       "alt": "ReGit: version control for research with semantic diffs and prose merges. Co-built with Muneer Alam; I built the research workspace frontend. Top 6 at Gradient Rush.",
       "summary": "Versioned research, semantic diffs & collaboration.",
       "profile_note": "with Muneer Alam · workspace frontend",
-      "focus": "`React` research versioning"
+      "focus": "Versioned research, semantic diffs & collaboration.",
+      "profile_category": "🟣 research",
+      "profile_stack": [
+        "React",
+        "Yjs"
+      ],
+      "profile_role": "workspace frontend"
     }
   ],
   "current_contributions": [
@@ -231,5 +261,12 @@
       "detail": "member · Green Belt · founder #6",
       "url": "https://github.com/flisk-sh/flisk/pull/3828"
     }
-  ]
+  ],
+  "upstream_notes": {
+    "Swift Collections": "Spanwise zip indices",
+    "Neo.mjs": "Store batches · lifecycle cleanup",
+    "Flisk": "CLI commands · manifest schema",
+    "PMD": "Java rule cleanup",
+    "Wirelight": "Contributor demo docs"
+  }
 }
