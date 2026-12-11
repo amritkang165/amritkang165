@@ -2,7 +2,6 @@
 
 GitHub remains the reference renderer; this preview supports native headings,
 links, tables, lists, disclosures, code blocks and the banner's picture element.
-The official Flisk badges load from their original Shields.io URLs.
 """
 
 import base64
@@ -54,7 +53,6 @@ CSS="""
 *{box-sizing:border-box}body{margin:0;padding:32px;background:#0d1117;color:#e6edf3;
 font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 article{max-width:920px;margin:auto}img{display:block;max-width:100%;height:auto}
-img[alt^="Flisk"]{display:inline-block;vertical-align:middle;margin:3px 2px 3px 0}
 a{color:#79b8ff;text-decoration:none}a:hover{text-decoration:underline}
 p{margin:18px 0}h2{font-size:23px;line-height:1.4;font-weight:600;margin:34px 0 16px;
 padding-bottom:8px;border-bottom:1px solid #30363d}sub{font-size:12px;vertical-align:baseline;color:#9da7b3}
