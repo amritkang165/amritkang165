@@ -16,4 +16,5 @@
 - CSE at **BITS Pilani**
 - Core member, **OSC Club**
 - **iOS dev** · **Open source** · **AI**
+- **[Flisk](https://github.com/flisk-sh/flisk-cli)** · founding contributor **#6** · Green Belt
 - Love organizing events.

@@ -47,6 +47,7 @@ def readme(data):
         '- CSE at **BITS Pilani**\n'
         '- Core member, **OSC Club**\n'
         '- **iOS dev** · **Open source** · **AI**\n'
+        f'- **[Flisk]({data["flisk"]["url"]})** · founding contributor **#6** · Green Belt\n'
         '- Love organizing events.',
     ])+'\n'
 
