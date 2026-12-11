@@ -13,7 +13,7 @@
 </picture>
 </p>
 
-- CS at **BITS Pilani** · **Bengaluru**
-- Building **macOS & iOS apps**, backends, and dev tools.
-- **[Flisk](https://github.com/flisk-sh/flisk-cli)** · founding contributor **#6** · Green Belt
-- **Hack Club Bengaluru** · **Ignite Room**
+- CSE at **BITS Pilani**
+- Core member, **OSC Club**
+- **iOS dev** · **Open source** · **AI**
+- Love organizing events.
