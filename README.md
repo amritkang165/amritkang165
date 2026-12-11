@@ -19,6 +19,8 @@ i’m **amrit** — CS at **BITS Pilani**, based in **Bengaluru**.
 
 i build native apps, backends, and developer tools.
 
+<p align="center">✦ <a href="#selected-builds">builds</a> &nbsp; · &nbsp; <a href="#open-source">open source</a> &nbsp; · &nbsp; <a href="#right-now">now</a> &nbsp; · &nbsp; <a href="#off-the-clock">after hours</a> ✦</p>
+
 ## selected builds
 
 | project | the idea |
@@ -29,7 +31,17 @@ i build native apps, backends, and developer tools.
 | [**Pocki**](https://github.com/amritkang165/Pocki)<br><sub>🔵 iOS</sub> | UPI screenshot → review → expense.<br><sub>`SwiftUI` · `Vision`</sub> |
 | [**ReGit**](https://github.com/amritkang165/ReGit)<br><sub>🟣 research</sub> | Versioned research, semantic diffs & collaboration.<br><sub>`React` · `Yjs` · workspace frontend</sub> |
 
-**side quests:** [iffy.ai](https://github.com/amritkang165/iffy-ai) · [exHacker](https://github.com/amritkang165/exHacker) · [TintAudit](https://github.com/amritkang165/TintAudit) · [Gotermi](https://github.com/amritkang165/Gotermi)
+<details>
+<summary>✧ side quests — take the scenic route</summary>
+
+| detour | what’s inside |
+| :--- | :--- |
+| [iffy.ai](https://github.com/amritkang165/iffy-ai) | “what if?” → branching simulations · co-built |
+| [exHacker](https://github.com/amritkang165/exHacker) | problem statement → project plan |
+| [TintAudit](https://github.com/amritkang165/TintAudit) | contrast checks in the browser · Swift → WebAssembly |
+| [Gotermi](https://github.com/amritkang165/Gotermi) | a terminal pet that reacts to your coding habits · Go |
+
+</details>
 
 ## open source
 

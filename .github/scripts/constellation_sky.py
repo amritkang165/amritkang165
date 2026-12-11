@@ -143,9 +143,14 @@ def banner(data, *, mobile=False, static=False, light=False):
         times.append(times[-1]+travel*distance/total)
     finish = start+travel
     idle = finish+.6
+    route = "M"+" L".join(f"{x},{y}" for x,y in points)
     p = [f'<image width="{w}" height="{h}" preserveAspectRatio="none" href="{nebula()}"/>',
          f'<rect width="{w}" height="{h}" fill="url(#night-shade)"/>',
          f'<ellipse cx="{w*.57:.1f}" cy="{h*.5:.1f}" rx="{w*.46:.1f}" ry="{h*.48:.1f}" fill="url(#atmosphere)"/>']
+    # Broad, low-contrast light behind the stars; motion waits for the reveal.
+    p.append(f'<g class="aurora" opacity=".22" fill="none" filter="url(#aurora-soften)" style="--idle:{idle}s">'
+             f'<path d="M{-w*.1:.1f},{h*.44:.1f} Q{w*.36:.1f},{-h*.12:.1f} {w*1.1:.1f},{h*.32:.1f}" stroke="#7aafff" stroke-width="35"/>'
+             f'<path d="M{w*.1:.1f},{h*.19:.1f} Q{w*.57:.1f},{h*.5:.1f} {w*1.1:.1f},{h*.05:.1f}" stroke="#887fdb" stroke-width="26"/></g>')
     rng = random.Random(165)
     # The background stars stay quiet during the story; a sparse subset twinkles
     # only after the last constellation star has been visited.
@@ -226,14 +231,27 @@ def banner(data, *, mobile=False, static=False, light=False):
                 f'filter="url(#bloom)" style="--at:{times[i]:.3f}s"/></g>')
         p.append(arrival(star,times[i],f"star-{i}"))
 
+    # A tiny binary-star orbit rewards a second look without covering a label.
+    x,y=points[6]
+    orbit=(f'<g transform="translate({x} {y}) rotate(-28) scale(1 .48)">'
+           '<circle r="21" fill="none" stroke="#aacbfa" stroke-width=".6" stroke-opacity=".28"/>'
+           f'<g class="orbiter" style="--idle:{idle}s">'
+           '<circle cx="21" r="7" fill="url(#star-halo)"/>'
+           '<circle cx="21" r="1.8" fill="#dfefff"/></g></g>')
+    p.append(arrival(orbit,finish-.1,"binary-star"))
+
     if not static:
-        path = "M"+" L".join(f"{x},{y}" for x,y in points)
+        # Brief signals follow the finished connections, separated by quiet sky.
+        for width,glow in [(5,' filter="url(#bloom)"'),(1.5,"")]:
+            p.append(f'<path class="signal" d="{route}" pathLength="1000" fill="none" '
+                     f'stroke="#d9edff" stroke-width="{width}" stroke-linecap="round" '
+                     f'stroke-dasharray="7 993"{glow} style="--idle:{idle+4}s"/>')
         p.append(f'<g class="traveler" style="--start:{start}s;--travel:{travel}s">'
                  f'<path d="M-33,0 Q-9,-4 2,0 Q-9,4 -33,0" fill="url(#comet-tail)"/>'
                  f'<circle r="15" fill="url(#star-halo)"/>'
                  f'<circle r="7" fill="#9fcaff" opacity=".8" filter="url(#bloom)"/>'
                  f'<circle r="2.8" fill="#ffffff"/>'
-                 f'<animateMotion begin="{start}s" dur="{travel}s" path="{path}" rotate="auto" calcMode="paced" fill="freeze"/></g>')
+                 f'<animateMotion begin="{start}s" dur="{travel}s" path="{route}" rotate="auto" calcMode="paced" fill="freeze"/></g>')
         # A single soft bloom marks completion and then fades away.
         x,y=points[-1]
         p.append(f'<circle class="completion-ring" cx="{x}" cy="{y}" r="30" fill="none" stroke="#8abaff" stroke-width=".7" vector-effect="non-scaling-stroke" '
@@ -288,6 +306,9 @@ def banner(data, *, mobile=False, static=False, light=False):
       .meteor {animation:meteor-pass 26s linear var(--idle) infinite both}
       .companion-glint {animation:distant-shimmer var(--period) ease-in-out var(--idle) infinite}
       .sky-detail {animation:discover 2.5s ease-out var(--at) both}
+      .aurora {animation:aurora-drift 24s ease-in-out var(--idle) infinite}
+      .orbiter {animation:orbit 22s linear var(--idle) infinite}
+      .signal {animation:signal-pass 34s linear var(--idle) infinite both}
       @keyframes arrive {from {opacity:0} to {opacity:1}}
       @keyframes connect {from {stroke-dashoffset:var(--length)} to {stroke-dashoffset:0}}
       @keyframes traveler-life {0% {opacity:0} 2%,96% {opacity:1} 100% {opacity:0}}
@@ -299,22 +320,26 @@ def banner(data, *, mobile=False, static=False, light=False):
       @keyframes completion-glow {0%,100% {opacity:0} 40% {opacity:.6}}
       @keyframes meteor-pass {0% {opacity:0;transform:translate(0,0)} 1% {opacity:.7} 4% {opacity:0;transform:translate(-260px,110px)} 100% {opacity:0;transform:translate(-260px,110px)}}
       @keyframes discover {from {opacity:0} to {opacity:.35}}
+      @keyframes aurora-drift {0%,100% {opacity:.22;transform:translate(0,0)} 50% {opacity:.36;transform:translate(16px,-9px)}}
+      @keyframes orbit {from {transform:rotate(0deg)} to {transform:rotate(360deg)}}
+      @keyframes signal-pass {0% {opacity:0;stroke-dashoffset:7} 1% {opacity:.8} 19% {opacity:.8} 21% {opacity:0;stroke-dashoffset:-1000} 100% {opacity:0;stroke-dashoffset:-1000}}
     """
     # Base values are the finished sky. Reduced-motion and non-animated viewers
     # see every label and connection immediately, with no moving traveler.
     css = motion+"""
-      .first-flare,.completion-ring,.completion-glow {opacity:0}
+      .first-flare,.completion-ring,.completion-glow,.signal {opacity:0}
       @media (prefers-reduced-motion: reduce) {
-        .arrival,.thread,.star-breathe,.field-spark,.first-flare,.traveler,.distant-glint,.completion-ring,.completion-glow,.meteor,.companion-glint,.sky-detail {animation:none!important}
+        .arrival,.thread,.star-breathe,.field-spark,.first-flare,.traveler,.distant-glint,.completion-ring,.completion-glow,.meteor,.companion-glint,.sky-detail,.aurora,.orbiter,.signal {animation:none!important}
         .arrival {opacity:1!important} .thread {stroke-dashoffset:0!important}
-        .traveler,.first-flare,.completion-ring,.completion-glow,.meteor {display:none}
+        .traveler,.first-flare,.completion-ring,.completion-glow,.meteor,.signal {display:none}
       }
     """
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc" data-reveal-end="{finish:.1f}">
   <title id="title">Amrit Kang — after hours, under the same sky</title>
-  <desc id="desc">A silver-blue constellation in a deep blue star-filled sky, with pine silhouettes at the edges. A light starts at the left and visits each main star once, revealing Amrit's systems, native Apple apps, AI, open source and community interests. Companion stars hint at Clippit, MERAWARD, scheduling, Pocki, JattChat (in progress), ReGit, exHacker, iffy.ai and developer tooling. After the path completes, the entire constellation stays visible and gently twinkles. Two decorative patterns, The Next Idea and Late Nights, emerge in the distance. Bengaluru; BITS Pilani.</desc>
+  <desc id="desc">A silver-blue constellation in a deep blue star-filled sky, with pine silhouettes at the edges. A light starts at the left and visits each main star once, revealing Amrit's systems, native Apple apps, AI, open source and community interests. Companion stars hint at Clippit, MERAWARD, scheduling, Pocki, JattChat (in progress), ReGit, exHacker, iffy.ai and developer tooling. After the path completes, the entire constellation stays visible and gently twinkles. Faint aurora light drifts behind the stars, a tiny companion orbits, and occasional signals run along the completed connections. Two decorative patterns, The Next Idea and Late Nights, emerge in the distance. Bengaluru; BITS Pilani.</desc>
   <defs>
     <filter id="bloom" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="aurora-soften" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
     <radialGradient id="atmosphere"><stop stop-color="#426eb8" stop-opacity=".14"/><stop offset=".6" stop-color="#4b5d9c" stop-opacity=".045"/><stop offset="1" stop-color="#111a39" stop-opacity="0"/></radialGradient>
     <radialGradient id="star-halo"><stop stop-color="#daeaff" stop-opacity=".65"/><stop offset=".18" stop-color="#8fbeff" stop-opacity=".2"/><stop offset="1" stop-color="#638aff" stop-opacity="0"/></radialGradient>
     <linearGradient id="silver-type" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".48" stop-color="#e4edff"/><stop offset="1" stop-color="#9dbbe5"/></linearGradient>

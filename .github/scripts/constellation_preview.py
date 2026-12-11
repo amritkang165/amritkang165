@@ -1,7 +1,7 @@
 """Standalone preview for the small Markdown subset used by the profile.
 
 GitHub remains the reference renderer; this preview supports native headings,
-links, tables, lists, code blocks and the single banner's picture element.
+links, tables, lists, disclosures, code blocks and the banner's picture element.
 The official Flisk badges load from their original Shields.io URLs.
 """
 
@@ -23,7 +23,7 @@ def inline(value):
 def markdown(value):
     rendered=[]
     for block in value.strip().split("\n\n"):
-        if block.startswith(("<!--", "<p>", "<p ", "<picture>", "<a id=")):
+        if block.startswith(("<!--", "<p>", "<p ", "<picture>", "<a id=", "<details>", "</details>")):
             rendered.append(block)
         elif block.startswith("## "):
             title=block[3:]
@@ -66,6 +66,7 @@ width:100%;font-size:15px}th,td{padding:11px 14px;border:1px solid #30363d;text-
 th{font-weight:600}td:first-child{width:29%;min-width:124px}tbody tr:nth-child(even){background:#161b2233}
 th[align="right"],td[align="right"]{text-align:right}
 hr{height:1px;border:0;background:#30363d;margin:30px 0}
+details{margin:20px 0}summary{cursor:pointer}details[open]>summary{margin-bottom:16px}
 @media(max-width:600px){body{padding:16px}th,td{padding:9px 10px}table{font-size:14px}
 td:first-child{min-width:103px;width:32%}h2{font-size:21px}pre{font-size:12px}}
 @media(prefers-color-scheme:light){body{background:white;color:#1f2328}a{color:#0969da}

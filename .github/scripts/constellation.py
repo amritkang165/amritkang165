@@ -62,9 +62,16 @@ def readme(data):
         banner_picture(),
         f'<p align="center"><a href="{links["portfolio"]}">portfolio ↗</a> &nbsp; / &nbsp; <a href="{links["linkedin"]}">linkedin ↗</a> &nbsp; / &nbsp; <a href="{links["email"]}">say hello ↗</a></p>',
         f'i’m **amrit** — CS at **BITS Pilani**, based in **{data["location"]}**.\n\n{data["intro"]}',
+        '<p align="center">✦ <a href="#selected-builds">builds</a> &nbsp; · &nbsp; <a href="#open-source">open source</a> &nbsp; · &nbsp; <a href="#right-now">now</a> &nbsp; · &nbsp; <a href="#off-the-clock">after hours</a> ✦</p>',
         '## selected builds',
         '| project | the idea |\n| :--- | :--- |\n'+'\n'.join(rows),
-        '**side quests:** [iffy.ai](https://github.com/amritkang165/iffy-ai) · [exHacker](https://github.com/amritkang165/exHacker) · [TintAudit](https://github.com/amritkang165/TintAudit) · [Gotermi](https://github.com/amritkang165/Gotermi)',
+        '<details>\n<summary>✧ side quests — take the scenic route</summary>\n\n'
+        '| detour | what’s inside |\n| :--- | :--- |\n'
+        '| [iffy.ai](https://github.com/amritkang165/iffy-ai) | “what if?” → branching simulations · co-built |\n'
+        '| [exHacker](https://github.com/amritkang165/exHacker) | problem statement → project plan |\n'
+        '| [TintAudit](https://github.com/amritkang165/TintAudit) | contrast checks in the browser · Swift → WebAssembly |\n'
+        '| [Gotermi](https://github.com/amritkang165/Gotermi) | a terminal pet that reacts to your coding habits · Go |\n\n'
+        '</details>',
         '## open source',
         f'**[Flisk]({flisk["url"]})** · organization member',
         '<p>\n'+'\n'.join(badges)+'\n</p>',
