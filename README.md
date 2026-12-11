@@ -13,7 +13,7 @@
 </picture>
 </p>
 
-- i’m **amrit** — CS at **BITS Pilani**, based in **Bengaluru**.
-- i turn **“what if?”** into Apple apps, backends, and developer tools. usually after 2am.
-- **[Flisk](https://github.com/flisk-sh/flisk-cli)** founding contributor **#6** · **Green Belt**. i like making tools a little nicer to use.
-- **Hack Club Bengaluru** & **Ignite Room** — some ideas need a room full of builders.
+- CS at **BITS Pilani** · **Bengaluru**
+- Building **macOS & iOS apps**, backends, and dev tools.
+- **[Flisk](https://github.com/flisk-sh/flisk-cli)** · founding contributor **#6** · Green Belt
+- **Hack Club Bengaluru** · **Ignite Room**
